@@ -1,0 +1,53 @@
+1.1
+- Installed the Python Latest Version and also i'have check the version with python --version 
+- Also Created the Virtual Environment using "python -m venv basics" and activated the venv using "basics\Scripts\activate"
+- Installed and Configured VSCode and also setup the code runner and all required library for Python
+- Installed a pyjoke package in venv using "pip install pyjokes" and then writen a short script to print the joke in "1.py"
+
+1.2
+- Python uses Indentation for organizing and grouping block of code for indentation we use tab or spaces and unconsistent indentation causes indentation error, 4 Space is the standard as per PEP 8 . also dont use tabs and spaces toegether in a project it create inconsistency.
+- Comment are part of code that the python interpreter Ingores while Executing the code , Single Line comment are made using "#" and we can also write multiline comment using either ''' or """, docstring is using comment at the start of a function or a method and we can call that comment using __doc__
+ex:- 2.py
+- PEP 8 is the official Python style guide that defines conventions for writing clean, redable and consistent Python code across Python Ecosystem,  Naming Convention of PEP 8 is "snake_case" for Variable , function and methods, "Pascal case(CapWords)" for classes, "UPPERCASE" for Constenats and "lowercase_with_underscore" for module andd packages.
+
+1.3
+- Dynamic Type is Python Core Features that makes it different from staically typed languages in Python variables are not bound to be specific type at declaration, instead it is determined durinf runtime based on assigned value mean a single variable can hold multiple different type throughout its lifetime
+ex 3.1.py
+-Data types in python defines the type of value stored in a variable and determine the operations that can be performed on that data. Since Python trate every value as object, each value is associated with specific data type
+ex 3.2.py
+-Type Conversion in Python is the Process of changing a value from one data type to another there are two type of type conversion Implicity
+ and Explicit Type Conversion
+  - In Implicit type conversion. Python automatically converts a lower priority data type into a higher priority data to avoid losing information, Type Priority in Python from Lower to Higher are:- 
+   - int - Integer
+   - float - Decimal 
+   - complex - Complex Number
+
+  - Explicit Type Conversion also called as the Type Casting is when a programmer manually chnage a value from one data type to another
+   - common type castting function are :- int() float() str() bool()
+   ex - 3.3.py
+  - type() is used to return the exactt class of the object
+  - isinstance(obj, class_or_tuple) check if the object is an instance of a class or any of its subclasses.
+
+1.4
+- Arithmetic Operator are used with the numeric values to perform comman mathematical operator. ex(4.1.py)
+- Assesement Operattor is used to assign the result of the expression to the variable. ex(4.1.py)
+- Comparison Operator is used to compare or check the relationship between two values and return a boolean result. ex(4.2.py)
+- Logical Operator are "and", "or", "not" Operator where "and" return true if both operands are true, "or" return true if at least one operand is true, and "not" retturn the opposite boolean values.
+-Identity Operator check two variable refer to the same object or not
+- Mmembership Operator is used to check if a value exist in a sequence or collection 
+
+1.5
+- String is Created using " or ' and multi line string is created using """ or ''', We cab Access particular value in the string witht the help of index value variable[index] or [start:end] and we can slice the the string using variable[start:end].
+-String have various method that are used to deal and work around string ex:- 5.2.py
+- There are multiple ways to format variable in a string eg 5.3.py
+- String ar eimmutable in nature even a small change will make a new string and on a general basic string are design to be immutable to keep them safe, consistent and efficient
+
+1.6
+- Print() fucntion is used to display output on the screen there are some parameter of print function each have there different use case
+ print(*object, sep=' ', end='\n, file=none)
+ - basic print fucntion is used to display the outoput in the console
+  - sep parameter(separacter) uses to separate multiple values inside a single print() stetement default is " "
+  - end parameter is used to  decide what print at the end of pritn() stement default is "\n"
+  - file parameter is sued to display output outside the console default is printing in a file
+
+- input() is used in order to take input from the user and we ahve the ability to converrt the string into int or float based on need this is called type conversion with input
