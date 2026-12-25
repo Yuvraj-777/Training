@@ -1,0 +1,58 @@
+2.1
+- Conditional Stetement are used to control the flow of  execution in a program based on specific conditions.They allow program to execute wheather a condition evaluates to True or False.
+ - If Statemnent is used to execute a bloack of code only when a specific condition is True.
+ - If else Stetement is used to execute a block of code when the condition is True and another block when condition is False.
+ - If-elif-else is sued to check multiple condition in program, but there ios condition innitially If will be chewcked and if if is false then 
+    only it will check for elif and if and if elif is false then only it will execute the else part.
+- Nested If-else ststement is an if else statement placed inside another if or else block, it is used to check condition under condition      
+  before any execution.
+ - Flattening in nested statement means reducing or removing unncessary nested if statetements by using logical operator
+- Ternary operator is used to handle conditional logic using inline if and its also called conditional expression syntax:- <expression_if_true> if <condition> else <expression_if_false>
+
+2.2
+- Loops are used to execute a block of code until a specific condition is met there are two main loop for and while loop
+ - for loop is sued to iterate over a sequence of iterable suck as string , list, tuple , dictionary or range
+  - range(start,stop,step) and many example:-2.1.py
+- Break Continue and Pass statement are called flow control statement theyeach have different work, Break is used to exit the loop immediately and continue is sued to skip the current iteration and pass is used to add a placeholder and these contrl the flow of loop in Python
+- Nested loop is a loop placed inside another loop. The inner loop executes completely for each iteration of outer looop
+ - Else clause on a for or while loop runs only if the loop finishes normally, break block the execution of else statement
+
+2.3
+- List are container used to store a set of values of any data type in [] they are mutuable and changable in nature, also how to access values using index[indexno] and how to use slice method [start:end:steps], and what is nested list and accessing values from nested list
+- list have various method refer to ex:3.2.py i have used almost every method ther
+- list comprehension is like the other way to create a klist in one line
+
+2.4
+
+-Tuple are immutable data type and tuple is created using (), i have used multiple operation of tuple check  ex4.1.py
+-Tuple unpacking is is used to extract any amount of specific value from the tuple we can pick multiple values using as * ex4.2.py
+- List vs tuple
+Feature	List	                    Tuple
+Syntax	[]	()
+Mutability	Mutable	              Immutable
+Modification	Allowed	            Not allowed
+Add elements	append(), extend()	No direct method
+Remove elements	remove(), pop()	  No direct method
+Sorting	sort()	                  Use sorted()
+Methods	Many	                    count(), index()
+Duplicates	Allowed	              Allowed
+Indexing	Supported	              Supported
+Slicing	Supported	                Supported
+Dictionary key	Cannot be used	  Can be used if all elements are hashable
+
+2.5
+- A dictionary is used to store data in a key value pair, keys must be unique and immutable such as strings or numbers, values can be of any data type include mutab;le or immutable type. We can access elements using key in dictinary instead of index.ex 5.1.py
+- There are various methods in dictionary used in ex5.2.py
+- we can iterate over the dictionary with the 3 ways and we can make dictionary ionside dictionary also called as nested dictionary ex: 5.3.py
+- lookup refers to finding or retrieving something using a key or reference. In Python dictionaries, a lookup means accessing a value using its key. it is faster as compare to finding a item or value or element with the help of values, on other hand linear search each element so it takes more time
+
+2.6
+- A set is a collection of unique elements in Python.
+ -The main characteristics of sets are:
+  - No duplicate values.
+  - Unordered collection.
+  - Mutable (you can add or remove elements).
+  - Elements must be hashable.
+  - No indexing or slicing.
+-There are multiple sort or set operation i have perform them onn ex6.2.py
+- The are various method in set and frozen set is immutable in nature we can ceate and perform operation but cant perform set methods ex:6.3.py
